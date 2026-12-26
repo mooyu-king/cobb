@@ -1,5 +1,6 @@
 :HL["/_next/static/css/2debb357332cb6ef.css","style"]
 :HL["/_next/static/css/958322b029e01a41.css","style"]
+:HL["/cobb-can-move-swingverse-cover.webp","image"]
 :HL["/cobb-can-move-dimes-game-cover.webp","image"]
 :HL["/cobb-can-move-zelis-racing-cover.webp","image"]
 :HL["/cobb-can-move-the-last-elevator-cover.webp","image"]
@@ -41,4 +42,4 @@
 :HL["/lovemaniac-scarlet-lust-logo-2.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"odio-el-chocolate","h":96,"c":"$Q2"}]]
-0:{"b":"1NlNaO0hixrlV2zeww1bs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ERfb63mb-mtXyhQPLZKE5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
