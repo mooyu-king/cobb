@@ -1,5 +1,5 @@
-:HL["/_next/static/css/2debb357332cb6ef.css","style"]
+:HL["/_next/static/css/7873b3f7d85e7c96.css","style"]
 :HL["/_next/static/css/958322b029e01a41.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"uncanny-cat-golf","h":96,"c":"$Q2"}]]
-0:{"b":"TyFjn_YRFmBDIXxuhqbQ2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"N8WEJv-bj1Nf4C0jQ4c01","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
